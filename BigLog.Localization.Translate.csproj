@@ -5,7 +5,7 @@
 		<Version>1.0.0</Version>
 		<Authors>BigLog.me</Authors>
 		<Description>
-			This library contains a few interfaces and realization for the most popular translation APIs: Google,
+			A few interfaces and realization for the popular translation APIs: Google,
 			Microsoft and DeepL. Connect them to your desktop or web-application.
 		</Description>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
