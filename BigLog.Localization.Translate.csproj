@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<PackageId>BigLog.Localization.Translate</PackageId>
+		<Version>1.0.0</Version>
+		<Authors>BigLog.me</Authors>
+		<Description>
+			This library contains a few interfaces and realization for the most popular translation APIs: Google,
+			Microsoft and DeepL. Connect them to your desktop or web-application.
+		</Description>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageReadmeFile>ReadMe.md</PackageReadmeFile>
+		<RepositoryUrl>https://github.com</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		
+		<TargetFrameworks>net8.0;net10.0;net11.0</TargetFrameworks>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="DeepL.net" Version="2.0.0" />
+		<PackageReference Include="Google.Cloud.Translation.V2" Version="3.5.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="ReadMe.md" Pack="true" PackagePath="\" />
+	</ItemGroup>
+
+</Project>
